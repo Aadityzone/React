@@ -4,11 +4,9 @@ import './App.css'
 
 function App() {
   const [] = useState(0)
-
   return (
     <>
       <h1 className='text-3xl bg-orange-500'>Currency</h1>  
-
     </>
   )
 }
